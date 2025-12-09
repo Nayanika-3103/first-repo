@@ -19,6 +19,7 @@ Frontend
 #### <li> Styling: Tailwind CSS v4 for a modern and responsive UI
 #### <li> Animations: Framer Motion for smooth algorithm visualizations
 #### Tilt Effect : "react-parallax-tilt"
+#### DEMO LINK - https://chimerical-starship-193947.netlify.app/
 
 # How to Use (with screenshots),
 ## Visualizer
