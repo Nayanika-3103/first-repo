@@ -19,6 +19,11 @@ Frontend
 #### <li> Styling: Tailwind CSS v4 for a modern and responsive UI
 #### <li> Animations: Framer Motion for smooth algorithm visualizations
 #### Tilt Effect : "react-parallax-tilt"
+#### How to setup the project?
+#### <li> clone the repo
+#### <li> In root directory and server directory install node modules(command-npm i)
+#### <li> start server(command-npm start)
+#### <li> start frontend in root directory(npm run dev ..>> for react vite)  
 #### DEMO LINK - https://chimerical-starship-193947.netlify.app/
 
 # How to Use (with screenshots),
